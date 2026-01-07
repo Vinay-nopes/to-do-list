@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List Application - Assignment 2</title>
+    <!-- Use Google Fonts for a premium, clean look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Daily Tasks</h1>
+            <p class="subtitle">To do list </p>
+        </header>
+
+        <section class="input-section">
+            <input type="text" id="todo-input" placeholder="What needs to be done?" aria-label="New task content">
+            <button id="add-btn">Add Task</button>
+        </section>
+
+        <section class="list-section">
+            <ul id="todo-list">
+                <!-- Tasks will be injected here by JavaScript -->
+            </ul>
+            <div id="empty-state" class="hidden">
+                <p>No tasks yet. Add one above!</p>
+            </div>
+        </section>
+
+        <!-- Documentation Section for Assignment Requirements -->
+        <footer class="documentation">
+            <small>Vinays -html css js made todo list app</small>
+        </footer>
+    </div>
+</body>
+
+</html>
